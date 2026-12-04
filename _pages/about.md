@@ -6,7 +6,7 @@ subtitle: Assistant Professor
 
 profile:
   align: right
-  image: wengong.jpg
+  image: wengong3.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Office 907</p>
